@@ -1,13 +1,10 @@
 # Moegeek小胖
 
-[Blog](https://blog.xpdbk.com)
-[GitHub](https://github.com/1x000)
-
 ## About Me
 
 ### Introduction
 
--  Hi, I’m [@小胖](https://blog.xpdbk.com)
+-  Hi, I’m 小胖
 -  I’m currently learning **java** **Python**
 -  How to reach me: huaweilaomke402@gmail.com
 
